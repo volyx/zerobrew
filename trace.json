@@ -1,0 +1,645 @@
+{
+  "traceEvents": [
+    {
+      "name": "install::execute",
+      "cat": "install",
+      "ph": "B",
+      "ts": 86787,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::plan",
+      "cat": "plan",
+      "ph": "B",
+      "ts": 86810,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::fetch_all_formulas",
+      "cat": "api",
+      "ph": "B",
+      "ts": 86811,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 86841,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 227822,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 227835,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 227852,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 227856,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 227860,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 320596,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 328330,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 334882,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 344697,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "B",
+      "ts": 344714,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "ApiClient::get_formula",
+      "cat": "api",
+      "ph": "E",
+      "ts": 439442,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::fetch_all_formulas",
+      "cat": "api",
+      "ph": "E",
+      "ts": 439450,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::plan",
+      "cat": "plan",
+      "ph": "E",
+      "ts": 439522,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::execute_with_progress",
+      "cat": "install",
+      "ph": "B",
+      "ts": 439782,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440083,
+      "pid": 7670,
+      "tid": 3
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440293,
+      "pid": 7670,
+      "tid": 3
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440392,
+      "pid": 7670,
+      "tid": 3
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440470,
+      "pid": 7670,
+      "tid": 3
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440492,
+      "pid": 7670,
+      "tid": 2
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "B",
+      "ts": 440635,
+      "pid": 7670,
+      "tid": 2
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 951928,
+      "pid": 7670,
+      "tid": 6
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 951970,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 952210,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 955613,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 955758,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 955760,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 962163,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 962175,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 962701,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 1300055,
+      "pid": 7670,
+      "tid": 11
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 1300213,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 1300513,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 1331006,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 1331119,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 1331120,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 1416596,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 1416604,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 1421101,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 2779793,
+      "pid": 7670,
+      "tid": 4
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 2780114,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 2780790,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 2820519,
+      "pid": 7670,
+      "tid": 6
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 2834602,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 2834699,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 2834700,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 2923559,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 2923565,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 2928074,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 2928096,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 2928189,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 2945702,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 2945806,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 2945807,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 2995505,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 2995510,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 2997175,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 4440227,
+      "pid": 7670,
+      "tid": 11
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 4440397,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 4440869,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Downloader::download_with_progress",
+      "cat": "download",
+      "ph": "E",
+      "ts": 4679926,
+      "pid": 7670,
+      "tid": 6
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 4712154,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 4712223,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 4712224,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 5444132,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 5444158,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 5516357,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "B",
+      "ts": 5516383,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "B",
+      "ts": 5516465,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "extract_tarball",
+      "cat": "extract",
+      "ph": "E",
+      "ts": 6116722,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Store::ensure_entry",
+      "cat": "store",
+      "ph": "E",
+      "ts": 6116782,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "B",
+      "ts": 6116782,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Cellar::materialize",
+      "cat": "materialize",
+      "ph": "E",
+      "ts": 6800598,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "B",
+      "ts": 6800630,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Linker::link_keg",
+      "cat": "link",
+      "ph": "E",
+      "ts": 7037949,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "Installer::execute_with_progress",
+      "cat": "install",
+      "ph": "E",
+      "ts": 7055021,
+      "pid": 7670,
+      "tid": 1
+    },
+    {
+      "name": "install::execute",
+      "cat": "install",
+      "ph": "E",
+      "ts": 7055107,
+      "pid": 7670,
+      "tid": 1
+    }
+  ],
+  "displayTimeUnit": "ms"
+}

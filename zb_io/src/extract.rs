@@ -7,6 +7,7 @@ use tar::Archive;
 use xz2::read::XzDecoder;
 use zstd::stream::read::Decoder as ZstdDecoder;
 
+use crate::trace_fn;
 use zb_core::Error;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -50,6 +51,8 @@ fn detect_compression(path: &Path) -> Result<CompressionFormat, Error> {
 }
 
 pub fn extract_tarball(tarball_path: &Path, dest_dir: &Path) -> Result<(), Error> {
+    trace_fn!("extract_tarball", "extract");
+
     let format = detect_compression(tarball_path)?;
 
     let file = File::open(tarball_path).map_err(|e| Error::StoreCorruption {

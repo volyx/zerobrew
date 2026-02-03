@@ -3,7 +3,7 @@ use indicatif::{MultiProgress, ProgressBar, ProgressStyle};
 use std::collections::HashMap;
 use std::sync::{Arc, Mutex};
 use std::time::Instant;
-use zb_io::{InstallProgress, ProgressCallback};
+use zb_io::{InstallProgress, ProgressCallback, trace_fn};
 
 use crate::utils::normalize_formula_name;
 
@@ -12,6 +12,8 @@ pub async fn execute(
     formulas: Vec<String>,
     no_link: bool,
 ) -> Result<(), zb_core::Error> {
+    trace_fn!("install::execute", "install");
+
     let start = Instant::now();
     println!(
         "{} Installing {}...",

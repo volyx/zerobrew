@@ -2,6 +2,7 @@ use std::fs;
 use std::io;
 use std::path::{Path, PathBuf};
 
+use crate::trace_fn;
 use zb_core::Error;
 
 pub struct Linker {
@@ -35,6 +36,8 @@ impl Linker {
     }
 
     pub fn link_keg(&self, keg_path: &Path) -> Result<Vec<LinkedFile>, Error> {
+        trace_fn!("Linker::link_keg", "link");
+
         self.link_opt(keg_path)?;
         let mut linked = Vec::new();
         for dir_name in ["bin", "lib", "libexec", "include", "share"] {

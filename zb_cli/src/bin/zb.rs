@@ -7,6 +7,7 @@ use zb_cli::{
     utils::get_root_path,
 };
 use zb_io::install::create_installer;
+use zb_io::trace::{finish_tracer, init_tracer};
 
 #[tokio::main]
 async fn main() {
@@ -19,6 +20,24 @@ async fn main() {
 }
 
 async fn run(cli: Cli) -> Result<(), zb_core::Error> {
+    // Initialize tracer if --trace-file is specified
+    init_tracer(cli.trace_file.clone());
+
+    let result = run_inner(cli).await;
+
+    // Write trace file if tracing was enabled
+    if let Some(path) = finish_tracer() {
+        eprintln!(
+            "{} Trace written to {}",
+            style("==>").cyan().bold(),
+            path.display()
+        );
+    }
+
+    result
+}
+
+async fn run_inner(cli: Cli) -> Result<(), zb_core::Error> {
     if let Commands::Completion { shell } = cli.command {
         return commands::completion::execute(shell);
     }

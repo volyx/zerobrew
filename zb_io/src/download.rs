@@ -17,6 +17,7 @@ use tokio::sync::{Mutex, Notify, RwLock, Semaphore, mpsc};
 
 use crate::blob::BlobCache;
 use crate::progress::InstallProgress;
+use crate::trace_fn;
 use zb_core::Error;
 
 const RACING_CONNECTIONS: usize = 3;
@@ -214,6 +215,8 @@ impl Downloader {
         name: Option<String>,
         progress: Option<DownloadProgressCallback>,
     ) -> Result<PathBuf, Error> {
+        trace_fn!("Downloader::download_with_progress", "download");
+
         if self.blob_cache.has_blob(expected_sha256) {
             // Report as already complete
             if let (Some(cb), Some(n)) = (&progress, &name) {

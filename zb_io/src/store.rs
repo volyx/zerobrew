@@ -5,6 +5,7 @@ use std::path::{Path, PathBuf};
 use fs4::fs_std::FileExt;
 
 use crate::extract::extract_tarball;
+use crate::trace_fn;
 use zb_core::Error;
 
 pub struct Store {
@@ -35,6 +36,8 @@ impl Store {
     }
 
     pub fn ensure_entry(&self, store_key: &str, blob_path: &Path) -> Result<PathBuf, Error> {
+        trace_fn!("Store::ensure_entry", "store");
+
         let entry_path = self.entry_path(store_key);
 
         // Fast path: already exists

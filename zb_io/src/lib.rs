@@ -12,6 +12,7 @@ mod linux_patch;
 pub mod materialize;
 pub mod progress;
 pub mod store;
+pub mod trace;
 
 pub use api::ApiClient;
 pub use blob::BlobCache;

@@ -12,6 +12,7 @@ use crate::link::{LinkedFile, Linker};
 use crate::materialize::Cellar;
 use crate::progress::{InstallProgress, ProgressCallback};
 use crate::store::Store;
+use crate::trace_fn;
 
 use zb_core::{Error, Formula, SelectedBottle, resolve_closure, select_bottle};
 
@@ -66,6 +67,8 @@ impl Installer {
 
     /// Resolve dependencies and plan the install
     pub async fn plan(&self, names: &[String]) -> Result<InstallPlan, Error> {
+        trace_fn!("Installer::plan", "plan");
+
         // Recursively fetch all formulas we need
         let formulas = self.fetch_all_formulas(names).await?;
 
@@ -164,6 +167,8 @@ impl Installer {
         &self,
         names: &[String],
     ) -> Result<BTreeMap<String, Formula>, Error> {
+        trace_fn!("Installer::fetch_all_formulas", "api");
+
         use std::collections::HashSet;
         use zb_core::select_bottle;
 
@@ -239,6 +244,8 @@ impl Installer {
         link: bool,
         progress: Option<Arc<ProgressCallback>>,
     ) -> Result<ExecuteResult, Error> {
+        trace_fn!("Installer::execute_with_progress", "install");
+
         let report = |event: InstallProgress| {
             if let Some(ref cb) = progress {
                 cb(event);

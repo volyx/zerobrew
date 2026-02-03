@@ -3,6 +3,8 @@ use std::io;
 use std::path::{Path, PathBuf};
 use zb_core::Error;
 
+use crate::trace_fn;
+
 #[cfg(target_os = "linux")]
 use crate::linux_patch::patch_placeholders;
 
@@ -41,6 +43,8 @@ impl Cellar {
         version: &str,
         store_entry: &Path,
     ) -> Result<PathBuf, Error> {
+        trace_fn!("Cellar::materialize", "materialize");
+
         let keg_path = self.keg_path(name, version);
 
         if keg_path.exists() {

@@ -15,6 +15,11 @@ pub struct Cli {
     #[arg(long, default_value = "48")]
     pub concurrency: usize,
 
+    /// Output trace file in Chrome Tracing JSON format for performance analysis.
+    /// View with chrome://tracing or ui.perfetto.dev
+    #[arg(long, value_name = "FILE")]
+    pub trace_file: Option<PathBuf>,
+
     #[command(subcommand)]
     pub command: Commands,
 }

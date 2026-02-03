@@ -1,4 +1,5 @@
 use crate::cache::{ApiCache, CacheEntry};
+use crate::trace_fn;
 use zb_core::{Error, Formula};
 
 pub struct ApiClient {
@@ -33,6 +34,8 @@ impl ApiClient {
     }
 
     pub async fn get_formula(&self, name: &str) -> Result<Formula, Error> {
+        trace_fn!("ApiClient::get_formula", "api");
+
         let url = format!("{}/{}.json", self.base_url, name);
 
         let cached_entry = self.cache.as_ref().and_then(|c| c.get(&url));
